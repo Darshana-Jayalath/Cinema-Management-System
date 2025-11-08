@@ -1,0 +1,717 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ICT 222\\CMS\\Cinema Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\ticket.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\ticket.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adminbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adminbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adminbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adminbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adm9inparking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adm9inparking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adminshop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adminshop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adminshop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adminshop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\deadpool3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\deadpool3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\deadpool3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\deadpool3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\dekstop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\dekstop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\confirmid.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\confirmid.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\adm9inparking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\adm9inparking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\avatarthelastairbender.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\avatarthelastairbender.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\shop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\shop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\shop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\shop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\newmovies.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\newmovies.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\newmovies.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\newmovies.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\kungfupanda.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\kungfupanda.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\kungfupanda.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\kungfupanda.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\parking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\parking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\register.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\register.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\register.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\register.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\raone.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\raone.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\raone.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\raone.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\parking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\parking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\ticket.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\ticket.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\dekstop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\dekstop.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\confirmid.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\confirmid.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\cinema management system.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\cinema management system.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\reset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\reset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\avatarthelastairbender.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\avatarthelastairbender.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\madmax.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\madmax.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\shazam2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\shazam2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\shazam2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\shazam2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\sfscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\sfscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\madmax.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\madmax.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\reservation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\reservation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\reservation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\reservation.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|f:\\ict 222\\cms\\cinema management system\\cinema management system\\reset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{17AF2B22-1997-497E-A553-AFB00F7850B4}|Cinema Management System\\Cinema Management System.vbproj|solutionrelative:cinema management system\\reset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Deadpool3.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Deadpool3.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Deadpool3.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Deadpool3.vb",
+              "RelativeToolTip": "Cinema Management System\\Deadpool3.vb",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAswGoAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:18:44.546Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Shop.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Shop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shop.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Shop.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-14T14:58:37.325Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Shop.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Shop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shop.vb",
+              "RelativeToolTip": "Cinema Management System\\Shop.vb",
+              "ViewState": "AQIAABcBAAAAAAAAAAAwwCkBAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-14T15:39:38.065Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ticket.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Ticket.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Ticket.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Ticket.vb",
+              "RelativeToolTip": "Cinema Management System\\Ticket.vb",
+              "ViewState": "AQIAADcAAAAAAAAAAAAQwEkAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T04:53:34.028Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Adminbooking.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminbooking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adminbooking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminbooking.vb",
+              "RelativeToolTip": "Cinema Management System\\Adminbooking.vb",
+              "ViewState": "AQIAAJQAAAAAAAAAAAAqwIoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T15:05:10.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adminbooking.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminbooking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adminbooking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminbooking.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Adminbooking.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T07:00:54.679Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Deadpool3.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Deadpool3.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Deadpool3.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Deadpool3.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Deadpool3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:08:47.933Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Adm9inparking.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adm9inparking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adm9inparking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adm9inparking.vb",
+              "RelativeToolTip": "Cinema Management System\\Adm9inparking.vb",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAgwF8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-13T07:58:03.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Adm9inparking.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adm9inparking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adm9inparking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adm9inparking.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Adm9inparking.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T07:01:14.629Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Parking.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Parking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Parking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Parking.vb",
+              "RelativeToolTip": "Cinema Management System\\Parking.vb",
+              "ViewState": "AQIAAL0AAAAAAAAAAAAwwM8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:16:30.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Admin.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Admin.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Admin.vb",
+              "RelativeToolTip": "Cinema Management System\\Admin.vb",
+              "ViewState": "AQIAAAYBAAAAAAAAAAAmwBcBAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T06:57:26.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Admin.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Admin.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Admin.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Admin.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Admin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:42:05.237Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Register.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Register.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Register.vb",
+              "RelativeToolTip": "Cinema Management System\\Register.vb",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAAAA8AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:16:01.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Register.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Register.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Register.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Register.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Register.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:10:10.723Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Reset.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reset.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Reset.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reset.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Reset.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-15T08:55:21.637Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Login.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Login.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Login.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Login.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:10:06.291Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Confirmid.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Confirmid.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Confirmid.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Confirmid.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Confirmid.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-15T08:40:54.573Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Reset.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reset.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Reset.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reset.vb",
+              "RelativeToolTip": "Cinema Management System\\Reset.vb",
+              "ViewState": "AQIAADcAAAAAAAAAAAD4v0UAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-15T08:58:38.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Confirmid.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Confirmid.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Confirmid.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Confirmid.vb",
+              "RelativeToolTip": "Cinema Management System\\Confirmid.vb",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAQwFEAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-15T08:46:33.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Adminshop.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminshop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adminshop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminshop.vb",
+              "RelativeToolTip": "Cinema Management System\\Adminshop.vb",
+              "ViewState": "AQIAAPcAAAAAAAAAAAAEwBcBAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-14T19:54:07.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Adminshop.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminshop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Adminshop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Adminshop.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Adminshop.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-14T18:02:25.817Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SFscreen.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\SFscreen.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\SFscreen.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\SFscreen.vb",
+              "RelativeToolTip": "Cinema Management System\\SFscreen.vb",
+              "ViewState": "AQIAAAEAAAAAAAAAAAA8wAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-14T14:37:39.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AvatarTheLastAirbender.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\AvatarTheLastAirbender.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\AvatarTheLastAirbender.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\AvatarTheLastAirbender.vb",
+              "RelativeToolTip": "Cinema Management System\\AvatarTheLastAirbender.vb",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwB8AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-13T19:05:26.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Shazam2.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shazam2.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Shazam2.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shazam2.vb",
+              "RelativeToolTip": "Cinema Management System\\Shazam2.vb",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwCsAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-13T19:04:30.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MadMax.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\MadMax.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\MadMax.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\MadMax.vb",
+              "RelativeToolTip": "Cinema Management System\\MadMax.vb",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAnwB8AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-13T19:03:18.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Newmovies.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Newmovies.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Newmovies.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Newmovies.vb",
+              "RelativeToolTip": "Cinema Management System\\Newmovies.vb",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAAAIcAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-13T15:56:19.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Kungfupanda.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Kungfupanda.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Kungfupanda.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Kungfupanda.vb",
+              "RelativeToolTip": "Cinema Management System\\Kungfupanda.vb",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAB4AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T06:10:59.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Cinema Management System",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Cinema Management System.vbproj",
+              "RelativeDocumentMoniker": "Cinema Management System\\Cinema Management System.vbproj",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Cinema Management System.vbproj",
+              "RelativeToolTip": "Cinema Management System\\Cinema Management System.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2024-07-12T04:12:28.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Newmovies.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Newmovies.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Newmovies.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Newmovies.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Newmovies.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-12T03:40:38.973Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AvatarTheLastAirbender.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\AvatarTheLastAirbender.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\AvatarTheLastAirbender.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\AvatarTheLastAirbender.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\AvatarTheLastAirbender.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:27:47.91Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Ticket.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Ticket.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Ticket.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Ticket.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Ticket.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:21:28.475Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Shazam2.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shazam2.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Shazam2.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Shazam2.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Shazam2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:20:28.611Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Kungfupanda.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Kungfupanda.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Kungfupanda.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Kungfupanda.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Kungfupanda.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:17:17.082Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Parking.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Parking.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Parking.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Parking.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Parking.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:16:27.742Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MadMax.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\MadMax.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\MadMax.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\MadMax.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\MadMax.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:15:54.444Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RaOne.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\RaOne.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\RaOne.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\RaOne.vb",
+              "RelativeToolTip": "Cinema Management System\\RaOne.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:13:36.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RaOne.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\RaOne.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\RaOne.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\RaOne.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\RaOne.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:10:19.096Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Reservation.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reservation.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Reservation.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reservation.vb",
+              "RelativeToolTip": "Cinema Management System\\Reservation.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwBwAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T17:09:04.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Login.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Login.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Login.vb",
+              "RelativeToolTip": "Cinema Management System\\Login.vb",
+              "ViewState": "AQIAAFMAAAAAAAAAAAA9wFMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:24:03.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Dekstop.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Dekstop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Dekstop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Dekstop.vb",
+              "RelativeToolTip": "Cinema Management System\\Dekstop.vb",
+              "ViewState": "AQIAAI4AAAAAAAAAAAAEwJoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:16:18.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dekstop.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Dekstop.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Dekstop.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Dekstop.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Dekstop.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:16:14.826Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\ApplicationEvents.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\ApplicationEvents.vb",
+              "RelativeToolTip": "Cinema Management System\\ApplicationEvents.vb",
+              "ViewState": "AQIAAAwAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:09:09.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Reservation.vb [Design]",
+              "DocumentMoniker": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reservation.vb",
+              "RelativeDocumentMoniker": "Cinema Management System\\Reservation.vb",
+              "ToolTip": "F:\\ICT 222\\CMS\\Cinema Management System\\Cinema Management System\\Reservation.vb [Design]",
+              "RelativeToolTip": "Cinema Management System\\Reservation.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-07-11T16:08:57.035Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

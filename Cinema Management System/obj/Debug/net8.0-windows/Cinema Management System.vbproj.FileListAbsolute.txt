@@ -1,0 +1,84 @@
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Dekstop.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Resources.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.GenerateResource.cache
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.GeneratedMSBuildEditorConfig.editorconfig
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.AssemblyInfoInputs.cache
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.AssemblyInfo.vb
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.CoreCompileInputs.cache
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Cinema Management System.exe
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Cinema Management System.deps.json
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Cinema Management System.runtimeconfig.json
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Cinema Management System.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Cinema Management System.pdb
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\refint\Cinema Management System.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.pdb
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.genruntimeconfig.cache
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\ref\Cinema Management System.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Parking.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Reservation.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Shop.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\Google.Protobuf.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\MySql.Data.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\ZstdSharp.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.AssemblyReference.cache
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema M.62D4E234.Up2Date
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.RaOne.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Deadpool3.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Kungfupanda.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Login.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.MadMax.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Register.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Shazam2.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Admin.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Ticket.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.AvatarTheLastAirbender.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Newmovies.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adm9inparking.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adminbooking.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\bin\Debug\net8.0-windows\MessagingToolkit.Barcode.dll
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.SFscreen.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adminshop.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Confirmid.resources
+F:\ICT 222\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Reset.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.AssemblyReference.cache
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adm9inparking.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Admin.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adminbooking.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Adminshop.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.AvatarTheLastAirbender.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Confirmid.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Deadpool3.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Dekstop.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Kungfupanda.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Login.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.MadMax.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Resources.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Newmovies.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Parking.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.RaOne.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Register.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Reservation.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Reset.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.SFscreen.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Shazam2.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Shop.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema_Management_System.Ticket.resources
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.GenerateResource.cache
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.GeneratedMSBuildEditorConfig.editorconfig
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.AssemblyInfoInputs.cache
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.AssemblyInfo.vb
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.vbproj.CoreCompileInputs.cache
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.dll
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\refint\Cinema Management System.dll
+F:\ICT 222\CMS\Cinema Management System\Cinema Management System\obj\Debug\net8.0-windows\Cinema Management System.pdb

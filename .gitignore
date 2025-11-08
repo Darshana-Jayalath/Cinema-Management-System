@@ -1,0 +1,65 @@
+# =========================
+# Visual Studio / .NET Ignore
+# =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+*.user
+*.suo
+*.cache
+*.pdb
+*.mdb
+*.ilk
+*.log
+*.tmp
+
+# Visual Studio files
+*.vspscc
+*.vssscc
+*.dbmdl
+*.vsp
+*.vsix
+*.ncb
+*.opendb
+*.VC.db
+*.aps
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Publish output
+publish/
+*.Publish.xml
+
+# Installer output
+Setup/Debug/
+Setup/Release/
+
+# Auto-generated files
+*.Designer.vb
+*.resources
+*.resx
+*.exe
+*.dll
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# JetBrains Rider / VS Code
+.idea/
+.vscode/
